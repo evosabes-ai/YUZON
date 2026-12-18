@@ -1,0 +1,14 @@
+YUZON-BASE/
+├── .github/
+│   └── workflows/
+│       └── build.yml
+├── app/
+│   ├── src/main/
+│   │   ├── assets/index.html
+│   │   ├── java/com/yuzon/app/
+│   │   │   └── MainActivity.java
+│   │   └── AndroidManifest.xml
+│   └── build.gradle
+├── build.gradle
+├── settings.gradle
+└── README.md
